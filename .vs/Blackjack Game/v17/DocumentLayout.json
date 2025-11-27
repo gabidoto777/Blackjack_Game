@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gabidoto\\Desktop\\Blackjack Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3437CE8-0847-4F1E-AAF7-B388E99C3A7C}|Blackjack Game\\Blackjack Game.vcxproj|C:\\Users\\Gabidoto\\Desktop\\Blackjack Game\\Blackjack Game\\BJ_Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D3437CE8-0847-4F1E-AAF7-B388E99C3A7C}|Blackjack Game\\Blackjack Game.vcxproj|solutionrelative:Blackjack Game\\BJ_Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BJ_Game.cpp",
+              "DocumentMoniker": "C:\\Users\\Gabidoto\\Desktop\\Blackjack Game\\Blackjack Game\\BJ_Game.cpp",
+              "RelativeDocumentMoniker": "Blackjack Game\\BJ_Game.cpp",
+              "ToolTip": "C:\\Users\\Gabidoto\\Desktop\\Blackjack Game\\Blackjack Game\\BJ_Game.cpp",
+              "RelativeToolTip": "Blackjack Game\\BJ_Game.cpp",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T20:37:57.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

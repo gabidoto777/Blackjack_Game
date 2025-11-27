@@ -1,0 +1,3 @@
+﻿  BJ_Game.cpp
+C:\Users\Gabidoto\Desktop\Blackjack Game\Blackjack Game\BJ_Game.cpp(91,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Blackjack Game.vcxproj -> C:\Users\Gabidoto\Desktop\Blackjack Game\x64\Debug\Blackjack Game.exe
